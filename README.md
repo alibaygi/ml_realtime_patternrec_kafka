@@ -308,7 +308,7 @@ If you use this project in your research, please cite:
 
 ```bibtex
 @software{ml_realtime_2025,
-  author = {Your Name},
+  author = {Ali Baygi},
   title = {Real-Time ML Pattern Recognition Pipeline with Kafka},
   year = {2025},
   url = {https://github.com/alibaygi/ml_realtime_patternrec_kafka}

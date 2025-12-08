@@ -89,7 +89,7 @@ For the easiest setup with all validations:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ml_realtime_patternrec_kafka.git
+git clone https://github.com/alibaygi/ml_realtime_patternrec_kafka.git
 cd ml_realtime_patternrec_kafka
 
 # Run automated setup (handles everything)
@@ -118,7 +118,7 @@ If you prefer to set up step-by-step:
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/ml_realtime_patternrec_kafka.git
+git clone https://github.com/alibaygi/ml_realtime_patternrec_kafka.git
 cd ml_realtime_patternrec_kafka
 ```
 
@@ -311,7 +311,7 @@ If you use this project in your research, please cite:
   author = {Your Name},
   title = {Real-Time ML Pattern Recognition Pipeline with Kafka},
   year = {2025},
-  url = {https://github.com/yourusername/ml_realtime_patternrec_kafka}
+  url = {https://github.com/alibaygi/ml_realtime_patternrec_kafka}
 }
 ```
 
@@ -319,8 +319,8 @@ If you use this project in your research, please cite:
 
 For issues and questions:
 - 📖 Check the [Troubleshooting](#troubleshooting) section
-- 🐛 Open an [Issue](https://github.com/yourusername/ml_realtime_patternrec_kafka/issues)
-- 💬 Start a [Discussion](https://github.com/yourusername/ml_realtime_patternrec_kafka/discussions)
+- 🐛 Open an [Issue](https://github.com/alibaygi/ml_realtime_patternrec_kafka/issues)
+- 💬 Start a [Discussion](https://github.com/alibaygi/ml_realtime_patternrec_kafka/discussions)
 
 ## Acknowledgments
 
